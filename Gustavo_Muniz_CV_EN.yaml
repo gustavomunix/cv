@@ -92,10 +92,10 @@ cv:
           - Led the store's operations and technology, with a custom checkout.
 
     projects:
-      - "**Nerava Player and Talune (Rust):** local media player for Windows 11
-        in WinUI 3, with SQLite and bit-perfect FLAC, and a music streaming
-        client with OAuth PKCE and FLAC decoding via Symphonia, both in
-        exclusive WASAPI."
+      - "**[Talune](https://github.com/Velora-Audio/talune-app):** desktop
+        TIDAL player in Tauri 2 and Svelte with a Rust core (OAuth PKCE,
+        SQLite, FLAC via Symphonia), bit-perfect in exclusive WASAPI,
+        CoreAudio, and ALSA."
 
     education:
       - institution: UNICV - Centro Universitário Cidade Verde
