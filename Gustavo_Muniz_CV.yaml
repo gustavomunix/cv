@@ -11,7 +11,7 @@ cv:
       username: gustavomunix
   sections:
     resumo:
-      - "Desenvolvedor full stack desde 2018, tecnólogo em Análise e
+      - "Desenvolvedor full stack desde 2018, quando comecei com projetos pessoais e freelancers, tecnólogo em Análise e
         Desenvolvimento de Sistemas. Na Multiverso das Letras, responsável pelas
         plataformas React/Next.js com Payload CMS, pelo portal do Prêmio em
         Laravel e por mais de 20 sites WordPress. Fundador da Agência Upgrade
@@ -25,8 +25,7 @@ cv:
         position: Desenvolvedor Web
         start_date: 2025-06
         location: São Paulo, SP
-        summary: "Grupo editorial e educacional com mais de 200 funcionários.
-          415 tickets concluídos no Jira."
+        summary: "Grupo editorial e educacional com mais de 200 funcionários."
         highlights:
           - "**Plataformas:** a de leitura serve o acervo em PDF pelo S3 e instala
             como PWA; a de literatura centraliza os roteiros de leitura do grupo.
@@ -71,7 +70,7 @@ cv:
         start_date: 2022-09
         end_date: 2025-08
         location: São Paulo, SP
-        summary: "Infraestrutura, sistemas e entrevistas técnicas de TI. CLT no
+        summary: "Liderança de TI: infraestrutura, sistemas, licenciamento Microsoft e decisões de implementação, além de entrevistas técnicas. CLT no
           primeiro ano, freelance depois."
         highlights:
           - "**Machado Food:** sistema de cantina com PDV e aplicativo,
@@ -111,8 +110,7 @@ cv:
           GraphQL, WordPress (Bedrock, Composer, WP-CLI, plugins e tema próprio),
           Bricks Builder, WooCommerce, JetEngine, ACF
       - label: Infraestrutura e qualidade
-        details: Cloudflare (Workers, D1, R2, KV, Queues, CDN), AWS S3, Docker,
-          GitHub Actions, CI/CD, SEO técnico, GTM, GA4, Core Web Vitals, WCAG
+        details: Git, GitHub Actions, CI/CD, Docker, Cloudflare (Workers, D1, R2, KV, Queues, CDN), AWS S3, SEO técnico, GTM, GA4, Core Web Vitals, WCAG
       - label: Idiomas
         details: Português nativo; inglês intermediário com leitura técnica
           avançada.
