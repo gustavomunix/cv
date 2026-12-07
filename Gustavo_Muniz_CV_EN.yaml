@@ -12,7 +12,8 @@ cv:
       username: gustavomunix
   sections:
     summary:
-      - "Full stack developer since 2018, technologist in Systems Analysis and
+      - "Full stack developer since 2018, when I started with personal projects
+        and freelance work, technologist in Systems Analysis and
         Development. At Multiverso das Letras, responsible for the
         React/Next.js platforms with Payload CMS, the Prêmio portal in Laravel,
         and more than 20 WordPress sites. Founder of Agência Upgrade (2023),
@@ -27,8 +28,7 @@ cv:
         position: Web Developer
         start_date: 2025-06
         location: São Paulo, SP
-        summary: "Publishing and education group with more than 200 employees.
-          415 Jira tickets completed."
+        summary: "Publishing and education group with more than 200 employees."
         highlights:
           - "**Platforms:** the reading platform serves the PDF collection
             through S3 and installs as a PWA; the literature platform
@@ -75,7 +75,8 @@ cv:
         start_date: 2022-09
         end_date: 2025-08
         location: São Paulo, SP
-        summary: "Infrastructure, systems, and technical IT interviews. CLT the
+        summary: "IT leadership: infrastructure, systems, Microsoft licensing,
+          and implementation decisions, as well as technical interviews. CLT the
           first year, freelance after."
         highlights:
           - "**Machado Food:** built the cafeteria system with a POS and an app,
@@ -115,8 +116,8 @@ cv:
           GraphQL APIs, WordPress (Bedrock, Composer, WP-CLI, own plugins and
           theme), Bricks Builder, WooCommerce, JetEngine, ACF
       - label: Infrastructure and quality
-        details: Cloudflare (Workers, D1, R2, KV, Queues, CDN), AWS S3, Docker,
-          GitHub Actions, CI/CD, technical SEO, GTM, GA4, Core Web Vitals, WCAG
+        details: Git, GitHub Actions, CI/CD, Docker, Cloudflare (Workers, D1, R2,
+          KV, Queues, CDN), AWS S3, technical SEO, GTM, GA4, Core Web Vitals, WCAG
       - label: Languages
         details: Native Portuguese; intermediate English with advanced technical
           reading.
