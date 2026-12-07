@@ -12,16 +12,15 @@ cv:
       username: gustavomunix
   sections:
     summary:
-      - "Full stack developer since 2018, starting with personal projects and
-        freelance work, technologist in Systems Analysis and
+      - "Full stack developer since 2018, beginning with personal and freelance
+        projects, technologist in Systems Analysis and
         Development. At Multiverso das Letras, responsible for the
         React/Next.js platforms with Payload CMS, the Prêmio portal in Laravel,
         and more than 20 WordPress sites. Founder of Agência Upgrade (2023),
         building Astro sites on Cloudflare and maintaining Canopy, an
         open-source WordPress boilerplate. At Cabekla, an agency client, the
-        team started updating the e-commerce store on their own the day after
-        training. Open to full-time employment (CLT) or contractor (PJ) roles,
-        remote, hybrid or on-site in São Paulo."
+        team updated the e-commerce store unaided from the day after training.
+        Open to CLT or PJ roles, remote, hybrid, or on-site in São Paulo."
 
     experience:
       - company: Multiverso das Letras
@@ -31,19 +30,18 @@ cv:
         summary: "Publishing and education group with more than 200 employees."
         highlights:
           - "**Platforms:** the reading platform serves the PDF collection
-            through S3 and installs as a PWA; the literature platform
-            centralizes the group's reading guides. Both use React, Next.js,
-            and Payload CMS, with a design system and WCAG 2.1 AA
-            accessibility."
-          - "**Projects portal:** map by state and municipality. Front-end in
-            Next.js 16, React 19, and TypeScript, with Apollo consuming GraphQL
-            from the Payload CMS back office."
-          - "**Prêmio Multiverso:** submissions portal that strips identifying
-            details from works for anonymous review, built with Laravel and
-            Filament. The award site uses WordPress and Bricks."
-          - "**Group sites:** more than 20 institutional and campaign sites on
-            WordPress with Bricks, JetEngine, and ACF. Technical SEO
-            and measurement with GTM, GA4, and Plausible."
+            via S3 and installs as a PWA; the literature platform centralizes
+            the group's reading guides. Both in React, Next.js, and Payload
+            CMS, with design system and WCAG 2.1 AA accessibility."
+          - "**Projects portal:** state-and-municipality map in Next.js 16,
+            React 19, and TypeScript; Apollo over the Payload CMS GraphQL
+            back office."
+          - "**Prêmio Multiverso:** submissions portal stripping identifying
+            details for anonymous review, in Laravel and Filament; award site
+            in WordPress and Bricks."
+          - "**Group sites:** more than 20 institutional and campaign sites in
+            WordPress (Bricks, JetEngine, ACF), plus technical SEO and
+            measurement via GTM, GA4, and Plausible."
 
       - company: Agência Upgrade
         position: Founder and Technical Lead
@@ -53,22 +51,22 @@ cv:
           own marketing team.
         highlights:
           - "**Cabekla Distribuidora:** rebuilt the B2B e-commerce store on
-            Canopy, with WooCommerce, a custom admin panel, pricing by customer
-            profile without plugins, and a multi-step checkout. Kept standard
-            PHP hosting instead of requiring a VPS. Ongoing maintenance,
-            with weekly updates, monitoring, and security."
+            Canopy (WooCommerce, custom admin panel, pricing by customer
+            profile without plugins, multi-step checkout), on standard PHP
+            hosting, without a VPS. Ongoing maintenance: weekly updates,
+            monitoring, and security."
           - "**[Canopy](https://github.com/Agencia-Upgrade/Canopy) (open source,
-            MIT):** code-first WordPress boilerplate, without a page builder.
-            Bedrock, Timber 2, native CSS in one file, and JS in islands.
-            PHPStan, Pint, CI/CD, and targets of WCAG 2.2 AA and Lighthouse
-            95+. In production at Cabekla."
-          - "**Upgrade Tools and AI:** internal hub of AI tools in Astro, React,
+            MIT):** code-first WordPress boilerplate without a page builder:
+            Bedrock, Timber 2, native CSS in one file, JS in islands, PHPStan,
+            Pint, CI/CD, WCAG 2.2 AA and Lighthouse 95+ targets. In production
+            at Cabekla."
+          - "**Upgrade Tools and AI:** internal AI-tools hub in Astro, React,
             and EmDash on Cloudflare, with passkey login and OpenAI-compatible
-            providers. Coordination of the agency's AI agents, from prospecting to
-            content."
+            providers; coordination of the agency's AI agents, from prospecting
+            to content."
           - "**Grove:** content and SEO SaaS for WordPress in Next.js 16 and
-            TypeScript, on Cloudflare Workers with D1, KV, Queues, Drizzle, and
-            Auth.js v5. Phase 1 complete."
+            TypeScript, on Cloudflare Workers (D1, KV, Queues, Drizzle,
+            Auth.js v5), phase 1 complete."
 
       - company: Colégio Machado de Assis
         position: IT Coordinator
@@ -76,12 +74,11 @@ cv:
         end_date: 2025-08
         location: São Paulo, SP
         summary: "IT leadership: infrastructure, systems, Microsoft licensing,
-          and implementation decisions, as well as technical interviews. CLT the
+          and implementation decisions, plus technical interviews. CLT the
           first year, freelance after."
         highlights:
-          - "**Machado Food:** built the cafeteria system with a POS and an app,
-            used by more than 5,000 people. It eliminated cash and gave parents
-            control of the balance."
+          - "**Machado Food:** cafeteria system (POS and app) used by more than
+            5,000 people, eliminating cash and giving parents balance control."
           - "**Other deliverables:** institutional website, a 16 TB NAS with
             backup, and migration to Google Workspace and Classroom."
 
@@ -97,7 +94,7 @@ cv:
     projects:
       - "**Nerava Player and Talune (Rust):** local media player for Windows 11
         in WinUI 3, with SQLite and bit-perfect FLAC, and a music streaming
-        client with OAuth PKCE and FLAC decoding via Symphonia. Both play in
+        client with OAuth PKCE and FLAC decoding via Symphonia, both in
         exclusive WASAPI."
 
     education:
