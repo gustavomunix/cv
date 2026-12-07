@@ -12,13 +12,13 @@ cv:
   sections:
     resumo:
       - "Desenvolvedor full stack desde 2018, tecnólogo em Análise e
-        Desenvolvimento de Sistemas. Na Multiverso das Letras, respondo pelas
+        Desenvolvimento de Sistemas. Na Multiverso das Letras, responsável pelas
         plataformas React/Next.js com Payload CMS, pelo portal do Prêmio em
-        Laravel e por mais de 20 sites WordPress. Em 2023 fundei a Agência
-        Upgrade, onde faço sites em Astro na Cloudflare e mantenho o Canopy,
+        Laravel e por mais de 20 sites WordPress. Fundador da Agência Upgrade
+        (2023), com sites em Astro na Cloudflare e manutenção do Canopy,
         boilerplate WordPress open source. Na Cabekla, cliente da agência, a
-        equipe passou a atualizar o e-commerce sozinha no primeiro dia após o
-        treinamento. Disponível para CLT ou PJ, remoto, híbrido ou presencial."
+        equipe passou a atualizar o e-commerce de forma autônoma no primeiro dia
+        após o treinamento. Disponível para CLT ou PJ, remoto, híbrido ou presencial."
 
     experiência:
       - company: Multiverso das Letras
@@ -26,7 +26,7 @@ cv:
         start_date: 2025-06
         location: São Paulo, SP
         summary: "Grupo editorial e educacional com mais de 200 funcionários.
-          Concluí 415 tickets no Jira."
+          415 tickets concluídos no Jira."
         highlights:
           - "**Plataformas:** a de leitura serve o acervo em PDF pelo S3 e instala
             como PWA; a de literatura centraliza os roteiros de leitura do grupo.
@@ -39,7 +39,7 @@ cv:
             obras para avaliação anônima, feito em Laravel com Filament. O site
             do prêmio usa WordPress e Bricks."
           - "**Sites do grupo:** mais de 20 sites institucionais e de campanha em
-            WordPress com Bricks, JetEngine e ACF. Mantenho o SEO técnico e a
+            WordPress com Bricks, JetEngine e ACF. SEO técnico e
             medição com GTM, GA4 e Plausible."
 
       - company: Agência Upgrade
@@ -49,10 +49,10 @@ cv:
         summary: Agência de marketing e tecnologia para empresas que têm time de
           marketing próprio.
         highlights:
-          - "**Cabekla Distribuidora:** reconstruí o e-commerce B2B sobre o
+          - "**Cabekla Distribuidora:** reconstrução do e-commerce B2B sobre o
             Canopy, com WooCommerce, painel administrativo próprio, preços por
-            perfil de cliente sem plugins e checkout em etapas. Mantive a
-            hospedagem PHP padrão em vez de exigir VPS. Sigo na manutenção, com
+            perfil de cliente sem plugins e checkout em etapas. Hospedagem PHP
+            padrão mantida, sem exigir VPS. Manutenção contínua, com
             atualizações semanais, monitoramento e segurança."
           - "**[Canopy](https://github.com/Agencia-Upgrade/Canopy) (open source,
             MIT):** boilerplate WordPress code-first, sem page builder. Bedrock,
@@ -60,7 +60,7 @@ cv:
             e metas de WCAG 2.2 AA e Lighthouse 95+. Em produção na Cabekla."
           - "**Upgrade Tools e IA:** hub interno de ferramentas com IA em Astro,
             React e EmDash na Cloudflare, com login por passkey e provedores
-            OpenAI-compatible. Coordeno os agentes de IA da agência, da
+            OpenAI-compatible. Coordenação dos agentes de IA da agência, da
             prospecção ao conteúdo."
           - "**Grove:** SaaS de conteúdo e SEO para WordPress em Next.js 16 e
             TypeScript, sobre Cloudflare Workers com D1, KV, Queues, Drizzle e
@@ -74,8 +74,8 @@ cv:
         summary: "Infraestrutura, sistemas e entrevistas técnicas de TI. CLT no
           primeiro ano, freelance depois."
         highlights:
-          - "**Machado Food:** criei o sistema de cantina com PDV e aplicativo,
-            usado por mais de 5 mil pessoas. Acabou com o dinheiro físico e deu aos
+          - "**Machado Food:** sistema de cantina com PDV e aplicativo,
+            usado por mais de 5 mil pessoas. Eliminou o dinheiro físico e deu aos
             pais controle do saldo."
           - "**Outras entregas:** site institucional, NAS de 16 TB com backup e
             migração para Google Workspace e Classroom."
@@ -87,7 +87,7 @@ cv:
         location: São Paulo, SP
         summary: E-commerce próprio de streetwear.
         highlights:
-          - Conduzi a operação e a tecnologia da loja, com checkout personalizado.
+          - Operação e tecnologia da loja, com checkout personalizado.
 
     projetos:
       - "**Nerava Player e Talune (Rust):** player de mídia local para Windows 11

@@ -13,10 +13,10 @@ cv:
   sections:
     summary:
       - "Full stack developer since 2018, technologist in Systems Analysis and
-        Development. At Multiverso das Letras, I am responsible for the
+        Development. At Multiverso das Letras, responsible for the
         React/Next.js platforms with Payload CMS, the Prêmio portal in Laravel,
-        and more than 20 WordPress sites. In 2023 I founded Agência Upgrade,
-        where I build Astro sites on Cloudflare and maintain Canopy, an
+        and more than 20 WordPress sites. Founder of Agência Upgrade (2023),
+        building Astro sites on Cloudflare and maintaining Canopy, an
         open-source WordPress boilerplate. At Cabekla, an agency client, the
         team started updating the e-commerce store on their own the day after
         training. Open to full-time employment (CLT) or contractor (PJ) roles,
@@ -28,7 +28,7 @@ cv:
         start_date: 2025-06
         location: São Paulo, SP
         summary: "Publishing and education group with more than 200 employees.
-          I completed 415 Jira tickets."
+          415 Jira tickets completed."
         highlights:
           - "**Platforms:** the reading platform serves the PDF collection
             through S3 and installs as a PWA; the literature platform
@@ -42,7 +42,7 @@ cv:
             details from works for anonymous review, built with Laravel and
             Filament. The award site uses WordPress and Bricks."
           - "**Group sites:** more than 20 institutional and campaign sites on
-            WordPress with Bricks, JetEngine, and ACF. I maintain technical SEO
+            WordPress with Bricks, JetEngine, and ACF. Technical SEO
             and measurement with GTM, GA4, and Plausible."
 
       - company: Agência Upgrade
@@ -55,7 +55,7 @@ cv:
           - "**Cabekla Distribuidora:** rebuilt the B2B e-commerce store on
             Canopy, with WooCommerce, a custom admin panel, pricing by customer
             profile without plugins, and a multi-step checkout. Kept standard
-            PHP hosting instead of requiring a VPS. I still handle maintenance,
+            PHP hosting instead of requiring a VPS. Ongoing maintenance,
             with weekly updates, monitoring, and security."
           - "**[Canopy](https://github.com/Agencia-Upgrade/Canopy) (open source,
             MIT):** code-first WordPress boilerplate, without a page builder.
@@ -64,7 +64,7 @@ cv:
             95+. In production at Cabekla."
           - "**Upgrade Tools and AI:** internal hub of AI tools in Astro, React,
             and EmDash on Cloudflare, with passkey login and OpenAI-compatible
-            providers. I coordinate the agency's AI agents, from prospecting to
+            providers. Coordination of the agency's AI agents, from prospecting to
             content."
           - "**Grove:** content and SEO SaaS for WordPress in Next.js 16 and
             TypeScript, on Cloudflare Workers with D1, KV, Queues, Drizzle, and
